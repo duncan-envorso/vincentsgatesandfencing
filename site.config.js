@@ -5,11 +5,11 @@
    ───────────────────────────────────────────────────────────── */
 window.SITE = {
   // Phone as you want it shown, e.g. "072 123 4567"
-  phone: "",
+  phone: "079 363 3994",
 
   // WhatsApp number in international format, digits only, no +, no leading 0.
   // e.g. 072 123 4567  →  "27721234567"
-  whatsapp: "",
+  whatsapp: "27793633994",
 
   email: "",
 
