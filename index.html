@@ -8,7 +8,7 @@
 <meta name="theme-color" content="#2B2F33">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Vincent's Gates & Fencing">
-<meta property="og:description" content="Steel gates, fencing, balustrades and railings, made in Vredenburg and fitted across Saldanha Bay by the owner who builds them.">
+<meta property="og:description" content="Steel gates, fencing, balustrades and railings, made to measure by an owner-run workshop in Vredenburg.">
 <meta property="og:image" content="/assets/og.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
@@ -47,24 +47,28 @@
   <div class="hgrid">
     <div class="htext">
       <p class="place">Vredenburg workshop · serving all of Saldanha Bay</p>
-      <h1>Steel gates, fencing and balustrades, built in Vredenburg and fitted by the man who welds them.</h1>
-      <p class="lead">Sliding gates, palisade, slatted and mesh fencing, staircases and railings for homes and businesses on the West Coast. You deal with Vincent from the first measurement to the last bolt.</p>
+      <h1>Steel gates, fencing and balustrades, welded in Vredenburg.</h1>
+      <p class="lead">Made to measure for homes and businesses on the West Coast. You deal with Vincent himself, from the first measurement to the last bolt.</p>
       <div class="cta">
         <a class="btn" href="#quote">Get a quote</a>
         <a class="btn ghost" href="#work">See our work</a>
-        <a class="btn ghost" data-link="wa" data-need="whatsapp" href="#quote">WhatsApp Vincent</a>
       </div>
-      <ul class="ticks">
-        <li>Owner-made and owner-installed</li>
-        <li>Made to measure in our own workshop</li>
-        <li>Finishes chosen for salty sea air</li>
-      </ul>
+      <p class="reach" data-need="whatsapp">Or <a data-link="wa" href="#quote">WhatsApp Vincent</a><span data-need="phone"> · call <a data-link="tel" href="#quote"><span data-fill="phone"></span></a></span></p>
     </div>
     <figure class="hphoto">
-      <img src="/assets/work/charcoal-slatted-gate.jpg" alt="Charcoal slatted sliding gate with a matching pedestrian gate in front of a white house" width="1600" height="1200" fetchpriority="high">
+      <img src="/assets/work/charcoal-slatted-gate.jpg" srcset="/assets/work/charcoal-slatted-gate-sm.jpg 720w, /assets/work/charcoal-slatted-gate.jpg 1600w" sizes="(max-width:900px) 100vw, 55vw" alt="Charcoal slatted sliding gate with a matching pedestrian gate in front of a white house" width="1600" height="1200" fetchpriority="high">
       <figcaption>Recent job: slatted sliding gate with matching pedestrian gate</figcaption>
     </figure>
   </div>
+</section>
+
+<section class="proof" aria-label="Why choose Vincent's">
+  <ul class="wrap">
+    <li><b>Owner-built</b><span>Quoted, welded and fitted by Vincent</span></li>
+    <li><b>Made to measure</b><span>Every job measured on site first</span></li>
+    <li><b>Coastal finishes</b><span>Protection chosen for salty air</span></li>
+    <li><b>Local</b><span>Workshop in Vredenburg</span></li>
+  </ul>
 </section>
 
 <section class="band light" id="work">
@@ -104,7 +108,7 @@
     </figure>
     <div>
       <h2>One owner, start to finish</h2>
-      <p class="intro">Vincent’s is a small, owner-run workshop, not a sales office. The person who quotes your job is the person who cuts the steel, welds it and bolts it in.</p>
+      <p class="intro">Vincent’s is a small, owner-run workshop, not a sales office. Vincent quotes, builds and installs every job himself, so nothing gets lost between a salesman and the workshop.</p>
       <ul class="why" id="whylist"></ul>
     </div>
   </div>
@@ -149,6 +153,11 @@
     <div>
       <h2>Get a quote</h2>
       <p class="intro">Tell us roughly what you need. Your message goes straight to Vincent, who’ll come and measure, then give you a price.</p>
+      <ol class="next">
+        <li>Fill in the form, it takes a minute</li>
+        <li>Send it on WhatsApp or email</li>
+        <li>Vincent replies to book a site visit</li>
+      </ol>
       <ul class="contact">
         <li data-need="phone"><span>Phone</span><a data-link="tel" href="#"><span data-fill="phone"></span></a></li>
         <li data-need="whatsapp"><span>WhatsApp</span><a data-link="wa" href="#">Message us</a></li>
@@ -165,8 +174,14 @@
           <select id="f-town" name="town"></select>
         </label>
       </div>
+      <div class="row2">
+        <label>Your phone number <small>(so Vincent can call back)</small><input id="f-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" placeholder="e.g. 072 123 4567"></label>
+        <label>Best time to reach you
+          <select id="f-when" name="when"><option>Any time</option><option>Mornings</option><option>Afternoons</option><option>After 5 pm</option><option>Weekends</option></select>
+        </label>
+      </div>
       <fieldset>
-        <legend>What do you need?</legend>
+        <legend>What do you need? <small>(pick all that apply)</small></legend>
         <div class="chips" id="f-need"></div>
       </fieldset>
       <label>Details <small>(width of the opening, length of fence, number of stairs, anything else)</small>
@@ -201,6 +216,12 @@
     <p class="small">© <span id="yr"></span> Vincent’s Gates &amp; Fencing · Vredenburg · Serving Saldanha Bay and the West Coast</p>
   </div>
 </footer>
+
+<div class="mbar" id="mbar">
+  <a class="btn" href="#quote">Get a quote</a>
+  <a class="btn wa" data-link="wa" data-need="whatsapp" href="#quote">WhatsApp</a>
+  <a class="btn ghost" data-link="tel" data-need="phone" href="#quote">Call</a>
+</div>
 
 <a class="wa-float" data-link="wa" data-need="whatsapp" href="#quote" aria-label="Chat on WhatsApp">
   <svg viewBox="0 0 32 32" width="28" height="28" aria-hidden="true"><path fill="currentColor" d="M16 3C9 3 3.3 8.6 3.3 15.6c0 2.4.7 4.6 1.9 6.6L3 29l7-2.1c1.9 1 4 1.6 6 1.6 7 0 12.7-5.7 12.7-12.7S23 3 16 3zm0 23.2c-1.9 0-3.8-.5-5.4-1.5l-.4-.2-4.1 1.2 1.2-4-.3-.4c-1.1-1.7-1.7-3.7-1.7-5.7C5.3 9.7 10.1 5 16 5s10.7 4.7 10.7 10.6S21.9 26.2 16 26.2zm5.9-7.9c-.3-.2-1.9-1-2.2-1.1-.3-.1-.5-.2-.7.2-.2.3-.8 1-1 1.2-.2.2-.4.2-.7.1-.3-.2-1.4-.5-2.6-1.6-1-.9-1.6-1.9-1.8-2.2-.2-.3 0-.5.1-.7l.5-.6c.2-.2.2-.4.3-.6.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.2-1.2 2.8s1.2 3.3 1.4 3.5c.2.2 2.4 3.7 5.8 5.1.8.4 1.4.6 1.9.7.8.3 1.6.2 2.2.1.7-.1 1.9-.8 2.2-1.5.3-.8.3-1.4.2-1.5-.1-.2-.3-.3-.6-.4z"/></svg>

@@ -16,12 +16,12 @@ const icons = {
 };
 
 const services = [
-  { img: 'modern-bar-sliding-gate', t: 'Sliding and swing gates', d: 'Sliding gates for driveways, and swing gates where there’s room to open. Plain bars, palisade, slats or decorative scrollwork.', l: ['Built to your opening and slope', 'Track, wheels and guide rollers', 'Ready for a motor, or fitted with one'] },
-  { img: 'blue-slatted-fence', t: 'Slatted gates and fencing', d: 'Steel frames with horizontal slats for privacy and a clean, modern look, in timber or wood-look composite.', l: ['Gates and matching fence panels', 'Between piers or on top of walls', 'Frame colour to suit the house'] },
-  { img: 'galvanised-palisade-wall', t: 'Palisade fencing', d: 'Tough steel pales with spear tops. Secure, see-through, and the classic look for homes, yards and industrial sites.', l: ['Freestanding or on top of a wall', 'Galvanised or painted', 'Matching gates'] },
-  { img: 'mesh-fencing-security-gates', t: 'Mesh and ClearVu fencing', d: 'High-security mesh that’s hard to climb or cut, with heavy-duty gates for homes, complexes and businesses.', l: ['Mesh panels and posts', 'Single and double security gates', 'Supplied and installed'] },
-  { img: 'staircase-timber-handrail', t: 'Staircases and balustrades', d: 'Steel stair frames and balustrades for inside the house, from simple bars to feature designs, with steel or timber handrails.', l: ['Stairs, landings and lofts', 'Horizontal, vertical or feature bars', 'Steel or timber handrails'] },
-  { img: 'waterfront-railing', t: 'Railings', d: 'Pool, deck, balcony and step railings that keep people safe without blocking the view.', l: ['Pools, decks and waterfronts', 'Outdoor steps and terraces', 'Gates to match'] },
+  { img: 'modern-bar-sliding-gate', t: 'Sliding and swing gates', c: 'Gates', d: 'Sliding gates for driveways, and swing gates where there’s room to open. Plain bars, palisade, slats or decorative scrollwork.', l: ['Built to your opening and slope', 'Track, wheels and guide rollers', 'Ready for a motor, or fitted with one'] },
+  { img: 'blue-slatted-fence', t: 'Slatted gates and fencing', c: 'Fencing', d: 'Steel frames with horizontal slats for privacy and a clean, modern look, in timber or wood-look composite.', l: ['Gates and matching fence panels', 'Between piers or on top of walls', 'Frame colour to suit the house'] },
+  { img: 'galvanised-palisade-wall', t: 'Palisade fencing', c: 'Fencing', d: 'Tough steel pales with spear tops. Secure, see-through, and the classic look for homes, yards and industrial sites.', l: ['Freestanding or on top of a wall', 'Galvanised or painted', 'Matching gates'] },
+  { img: 'mesh-fencing-security-gates', t: 'Mesh and ClearVu fencing', c: 'Fencing', d: 'High-security mesh that’s hard to climb or cut, with heavy-duty gates for homes, complexes and businesses.', l: ['Mesh panels and posts', 'Single and double security gates', 'Supplied and installed'] },
+  { img: 'staircase-timber-handrail', t: 'Staircases and balustrades', c: 'Balustrades & stairs', d: 'Steel stair frames and balustrades for inside the house, from simple bars to feature designs, with steel or timber handrails.', l: ['Stairs, landings and lofts', 'Horizontal, vertical or feature bars', 'Steel or timber handrails'] },
+  { img: 'waterfront-railing', t: 'Railings', c: 'Railings', d: 'Pool, deck, balcony and step railings that keep people safe without blocking the view.', l: ['Pools, decks and waterfronts', 'Outdoor steps and terraces', 'Gates to match'] },
 ];
 const also = [
   { k: 'bars', t: 'Burglar bars', d: 'Made to measure for windows and doors, plain or decorative.' },
@@ -85,7 +85,7 @@ const faqs = [
 ];
 
 /* ── render ─────────────────────────────────────────────── */
-$('#svc').innerHTML = services.map(s => `<article class="card"><img src="/assets/work/${s.img}-sm.jpg" alt="${s.t}: example of our work" loading="lazy" width="720" height="540"><div><h3>${s.t}</h3><p>${s.d}</p><ul>${s.l.map(x => `<li>${x}</li>`).join('')}</ul></div></article>`).join('');
+$('#svc').innerHTML = services.map(s => `<article class="card"><img src="/assets/work/${s.img}-sm.jpg" alt="${s.t}: example of our work" loading="lazy" width="720" height="540"><div><h3>${s.t}</h3><p>${s.d}</p><ul>${s.l.map(x => `<li>${x}</li>`).join('')}</ul><div class="acts"><button type="button" data-see="${s.c}">See examples</button><button type="button" data-quote="${s.t}">Quote for this</button></div></div></article>`).join('');
 $('#also').innerHTML = also.map(a => `<div>${icons[a.k].replaceAll('#2B2F33', '#fff')}<div><h3>${a.t}</h3><p>${a.d}</p></div></div>`).join('');
 $('#whylist').innerHTML = why.map(([b, t]) => `<li><b>${b}</b><span>${t}</span></li>`).join('');
 $('#fin').innerHTML = finishes.map(([b, t, e]) => `<div class="fin"><b>${b}</b><span>${t}</span><em>${e}</em></div>`).join('');
@@ -127,19 +127,19 @@ const grid = $('#grid'), lb = $('#lb');
 $('#filters').innerHTML = cats.map(c => `<button type="button" aria-pressed="${c === 'All'}" data-c="${esc(c)}">${esc(c)}</button>`).join('');
 const drawGrid = () => {
   shown = cat === 'All' ? work : work.filter(w => w.c === cat);
-  grid.innerHTML = shown.map((w, i) => `<button class="tile ${w.z}" data-i="${i}" aria-label="View photo: ${esc(w.t)}"><img src="${esc(w.sm)}" alt="${esc(w.t)}" loading="lazy"><span>${esc(w.t)}</span></button>`).join('');
+  grid.innerHTML = shown.map((w, i) => `<button class="tile ${w.z}" data-i="${i}" aria-label="View photo: ${esc(w.t)}"><img src="${esc(w.sm)}" alt="${esc(w.t)}" loading="lazy"><em>${esc(w.c)}</em><span>${esc(w.t)}</span></button>`).join('');
 };
 let cut = true;
 const more = $('#more');
 const drawCut = () => { grid.classList.toggle('cut', cut); more.hidden = !cut || shown.length <= 8; more.textContent = `Show all ${shown.length} photos`; };
 drawGrid(); drawCut();
 more.addEventListener('click', () => { cut = false; drawCut(); });
-$('#filters').addEventListener('click', e => {
-  const b = e.target.closest('button'); if (!b) return;
-  cat = b.dataset.c;
-  $$('#filters button').forEach(x => x.setAttribute('aria-pressed', x === b));
+const setCat = c => {
+  cat = cats.includes(c) ? c : 'All';
+  $$('#filters button').forEach(x => x.setAttribute('aria-pressed', x.dataset.c === cat));
   drawGrid(); drawCut();
-});
+};
+$('#filters').addEventListener('click', e => { const b = e.target.closest('button'); if (b) setCat(b.dataset.c); });
 const showPhoto = i => {
   cur = (i + shown.length) % shown.length;
   const w = shown[cur];
@@ -189,21 +189,55 @@ nav.addEventListener('click', e => { if (e.target.closest('a')) { nav.classList.
 
 /* ── quote form → WhatsApp / email ──────────────────────── */
 const form = $('#qform'), err = $('#f-err'), out = $('#out');
+const fields = ['f-name', 'f-town', 'f-phone', 'f-when', 'f-msg'];
+const KEY = 'vgf-quote-draft';
 let lastMsg = '';
+// keep an unsent draft in this browser so a visitor doesn't lose it
+const saveDraft = () => { try { localStorage.setItem(KEY, JSON.stringify({ ...Object.fromEntries(fields.map(f => [f, $('#' + f).value])), needs: $$('#f-need input:checked').map(i => i.value) })); } catch {} };
+try {
+  const d = JSON.parse(localStorage.getItem(KEY) || 'null');
+  if (d) { fields.forEach(f => { if (d[f]) $('#' + f).value = d[f]; }); $$('#f-need input').forEach(i => { i.checked = (d.needs || []).includes(i.value); }); }
+} catch {}
+form.addEventListener('input', e => { e.target.classList?.remove('bad'); $('#f-need').classList.remove('bad'); saveDraft(); });
+form.addEventListener('change', saveDraft);
+
+const quoteFor = t => {
+  const box = $$('#f-need input').find(i => i.value === t);
+  if (box) box.checked = true;
+  saveDraft();
+  $('#quote').scrollIntoView({ behavior: 'smooth' });
+  setTimeout(() => $('#f-name').focus({ preventScroll: true }), 600);
+};
+$('#svc').addEventListener('click', e => {
+  const b = e.target.closest('button'); if (!b) return;
+  if (b.dataset.see) { setCat(b.dataset.see); $('#work').scrollIntoView({ behavior: 'smooth' }); }
+  if (b.dataset.quote) quoteFor(b.dataset.quote);
+});
+
 form.addEventListener('submit', e => {
   e.preventDefault();
   const name = $('#f-name').value.trim();
   const town = $('#f-town').value;
+  const phone = $('#f-phone').value.trim();
+  const when = $('#f-when').value;
   const needs = $$('#f-need input:checked').map(i => i.value);
   const msg = $('#f-msg').value.trim();
-  if (!name) { err.textContent = 'Please add your name.'; $('#f-name').focus(); return; }
-  if (!needs.length && !msg) { err.textContent = 'Pick what you need, or add a few details.'; return; }
+  const problems = [];
+  if (!name) { problems.push('your name'); $('#f-name').classList.add('bad'); }
+  if (phone && phone.replace(/\D/g, '').length < 9) { problems.push('a full phone number'); $('#f-phone').classList.add('bad'); }
+  if (!needs.length && !msg) { problems.push('what you need'); $('#f-need').classList.add('bad'); }
+  if (problems.length) {
+    err.textContent = 'Please add ' + problems.join(', ').replace(/, ([^,]*)$/, ' and $1') + '.';
+    form.querySelector('.bad input, input.bad, .bad')?.focus?.();
+    return;
+  }
   err.textContent = '';
   lastMsg = [
     `Hi Vincent, I’d like a quote please.`,
     ``,
     `Name: ${name}`,
     `Town: ${town}`,
+    phone ? `Phone: ${phone} (${when.toLowerCase()})` : '',
     needs.length ? `Need: ${needs.join(', ')}` : '',
     msg ? `Details: ${msg}` : '',
   ].filter((l, i) => l || i === 1).join('\n');
@@ -211,6 +245,7 @@ form.addEventListener('submit', e => {
   if (waNum) btns.push(`<a class="btn" target="_blank" rel="noopener" href="${waLink(lastMsg)}">Send on WhatsApp</a>`);
   if (S.email) btns.push(`<a class="btn ghost" href="mailto:${esc(S.email)}?subject=${encodeURIComponent('Quote request – ' + name)}&body=${encodeURIComponent(lastMsg)}">Send by email</a>`);
   if (!btns.length && S.phone) btns.push(`<span>Copy the message below and send it to <b>${esc(S.phone)}</b>.</span>`);
+  if (waNum) btns.push(`<p class="saved">Tip: after it opens, send a photo of the spot in the same chat. It helps Vincent price it faster.</p>`);
   $('#outbtns').innerHTML = btns.join('');
   $('#outtxt').textContent = lastMsg;
   out.hidden = false;
@@ -221,6 +256,19 @@ $('#copy').addEventListener('click', async () => {
   catch { $('#copy').textContent = 'Select the text above to copy'; }
   setTimeout(() => { $('#copy').textContent = 'Copy message'; }, 2500);
 });
+
+/* ── header state, active menu item, mobile action bar ── */
+const hdr = $('.top'), mbar = $('#mbar');
+const onScroll = () => hdr.classList.toggle('scrolled', scrollY > 8);
+addEventListener('scroll', onScroll, { passive: true }); onScroll();
+const navLinks = $$('#nav a[href^="#"]:not(.btn)');
+const spy = new IntersectionObserver(es => es.forEach(en => {
+  if (en.isIntersecting) navLinks.forEach(a => a.classList.toggle('on', a.getAttribute('href') === '#' + en.target.id));
+}), { rootMargin: '-45% 0px -50% 0px' });
+navLinks.forEach(a => { const t = $(a.getAttribute('href')); if (t) spy.observe(t); });
+// hide the phone action bar while the quote form is on screen
+const formSeen = new IntersectionObserver(es => es.forEach(en => mbar.classList.toggle('away', en.isIntersecting)), { threshold: .15 });
+formSeen.observe($('#quote'));
 
 if (!S.phone && !S.whatsapp && !S.email) console.warn('site.config.js: add a phone, WhatsApp number or email so customers can reach you.');
 }
