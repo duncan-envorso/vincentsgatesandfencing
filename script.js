@@ -98,7 +98,7 @@ if (form) {
     }
     err.textContent = '';
     lastMsg = [
-      `Hi Vincent, I’d like a quote please.`, ``,
+      `Hi, I’d like a quote please.`, ``,
       `Name: ${name}`, `Town: ${town}`,
       phone ? `Phone: ${phone} (${when.toLowerCase()})` : '',
       needs.length ? `Need: ${needs.join(', ')}` : '',
@@ -108,7 +108,7 @@ if (form) {
     if (WA) btns.push(`<a class="btn" target="_blank" rel="noopener" href="https://wa.me/${WA}?text=${encodeURIComponent(lastMsg)}">Send on WhatsApp</a>`);
     if (EMAIL) btns.push(`<a class="btn ghost" href="mailto:${esc(EMAIL)}?subject=${encodeURIComponent('Quote request – ' + name)}&body=${encodeURIComponent(lastMsg)}">Send by email</a>`);
     if (!btns.length && PHONE) btns.push(`<span>Copy the message below and send it to <b>${esc(PHONE)}</b>.</span>`);
-    if (WA) btns.push(`<p class="saved">Tip: after it opens, send a photo of the spot in the same chat. It helps Vincent price it faster.</p>`);
+    if (WA) btns.push(`<p class="saved">Tip: after it opens, send a photo of the spot in the same chat. It helps us price it faster.</p>`);
     $('#outbtns').innerHTML = btns.join('');
     $('#outtxt').textContent = lastMsg;
     out.hidden = false;

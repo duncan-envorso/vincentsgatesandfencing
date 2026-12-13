@@ -10,7 +10,6 @@ export const site = {
   phoneIntl: "+27793633994",
   whatsapp: "27793633994",
   email: "",
-  owner: "Vincent",
   street: "31 Proses Street",
   town: "Vredenburg",
   postcode: "7380",
@@ -67,7 +66,7 @@ export const services = [
     h1: "Sliding gates and swing gates, made to measure on the West Coast",
     desc: "Steel sliding gates and swing gates made in our Vredenburg workshop and installed across Saldanha Bay, Langebaan and the West Coast. Galvanised for sea air, ready for a gate motor.",
     card: "Sliding gates for driveways, and swing gates where there’s room to open. Plain bars, palisade, slats or decorative scrollwork.",
-    intro: "A driveway gate is the part of your property people use every day, so it has to run smoothly, lock properly and survive the salt wind. Every gate we build is measured on site, made in our workshop in Vredenburg and installed by Vincent himself.",
+    intro: "A driveway gate is the part of your property people use every day, so it has to run smoothly, lock properly and survive the salt wind. Every gate we build is measured on site, made in our workshop in Vredenburg and installed by us, backed by 10 years of experience.",
     offer: [
       ["Sliding driveway gates", "Run along the inside of the wall on a ground track. No swing space needed and the wind can’t push them around."],
       ["Swing gates", "Single or double leaf, for driveways, farm entrances and spots without room for a sliding gate to run back."],
@@ -82,8 +81,8 @@ export const services = [
       "Near the sea, hot-dip galvanising under the paint is what stops rust starting at the welds.",
     ],
     faq: [
-      ["How much does a sliding gate cost?", "It depends mainly on the width, the infill and the finish. Send a photo of the opening and a rough width on WhatsApp and Vincent will give you an idea, then come out to measure for an exact price."],
-      ["Can you make a gate to match my existing fence?", "Yes. Send photos of the fence and Vincent will match the bar spacing, profile and colour as closely as possible."],
+      ["How much does a sliding gate cost?", "It depends mainly on the width, the infill and the finish. Send a photo of the opening and a rough width on WhatsApp and we’ll give you an idea, then come out to measure for an exact price."],
+      ["Can you make a gate to match my existing fence?", "Yes. Send photos of the fence and we’ll match the bar spacing, profile and colour as closely as possible."],
       ["Do you install gate motors as well?", "Yes. We can build the gate ready for a motor or supply and fit one, so the whole job is done by one person."],
     ],
     kw: ["sliding gates Vredenburg", "steel gates Saldanha", "driveway gates Langebaan", "swing gates West Coast", "galvanised gates"],
@@ -109,7 +108,7 @@ export const services = [
       "Palisade mounted on a wall gets you height and security without having to build the wall higher.",
     ],
     faq: [
-      ["Palisade or ClearVu, which is better?", "Palisade is strong, cheaper and easy to see through. ClearVu-style mesh is harder to climb or cut and looks more modern, but usually costs more. Vincent can price both for your site."],
+      ["Palisade or ClearVu, which is better?", "Palisade is strong, cheaper and easy to see through. ClearVu-style mesh is harder to climb or cut and looks more modern, but usually costs more. We can price both for your site."],
       ["Can palisade go on top of my existing wall?", "Usually, yes, as long as the wall is solid. Send a photo of the wall and the length of each section."],
       ["Does galvanised palisade rust?", "Hot-dip galvanised steel resists rust far better than painted steel, which is why we recommend it close to the sea."],
     ],
@@ -135,7 +134,7 @@ export const services = [
     ],
     faq: [
       ["Is ClearVu more expensive than palisade?", "Usually, yes, because the mesh and fittings cost more. In return it’s much harder to climb or cut through."],
-      ["Can you add a gate to existing mesh fencing?", "Yes. Send a photo and the width you need and Vincent will build a matching security gate."],
+      ["Can you add a gate to existing mesh fencing?", "Yes. Send a photo and the width you need and we’ll build a matching security gate."],
     ],
     kw: ["ClearVu fencing West Coast", "mesh fencing Saldanha", "security fencing Vredenburg", "ClearVu Langebaan"],
   },
@@ -180,12 +179,12 @@ export const services = [
     ],
     price: ["Length of balustrade and number of corners", "Design: plain bars or feature inserts", "Steel or timber handrail", "Whether it’s a balustrade only or a full stair frame"],
     know: [
-      "Balustrades for homes need to be high enough and have gaps small enough that a child can’t slip through. Vincent builds to suit, and your architect or builder can confirm the rules for your plans.",
+      "Balustrades for homes need to be high enough and have gaps small enough that a child can’t slip through. We build to suit, and your architect or builder can confirm the rules for your plans.",
       "Builders and architects are welcome to send drawings for pricing.",
     ],
     faq: [
       ["Do you make staircases or only the balustrade?", "Both. We make balustrades for existing stairs and steel stair frames with timber treads."],
-      ["Can you work from my architect’s drawings?", "Yes. Send the drawings and Vincent will price from them, then confirm measurements on site."],
+      ["Can you work from my architect’s drawings?", "Yes. Send the drawings and we’ll price from them, then confirm measurements on site."],
       ["Do you do outdoor balustrades too?", "Yes, for terraces, balconies and outside steps, with a finish suited to the weather."],
     ],
     kw: ["steel balustrades Vredenburg", "balustrades Langebaan", "steel staircase West Coast", "stair railings Saldanha"],
@@ -236,7 +235,7 @@ export const services = [
     ],
     faq: [
       ["Will my gate motor work during power cuts?", "Gate motors normally run off a battery that the mains keeps charged, so they keep going through a power cut until the battery runs low. Ask about battery size if you get long outages."],
-      ["Can you put a motor on my existing gate?", "Often, yes, as long as the gate runs freely and is in good condition. Send a video of it opening and closing and Vincent will tell you what’s needed."],
+      ["Can you put a motor on my existing gate?", "Often, yes, as long as the gate runs freely and is in good condition. Send a video of it opening and closing and we’ll tell you what’s needed."],
     ],
     kw: ["gate motor installation Vredenburg", "gate motors Saldanha", "gate automation Langebaan", "sliding gate motor West Coast"],
   },
@@ -266,9 +265,9 @@ export const services = [
     photos: ["landing-balustrade", "timber-clad-gate-spikes", "mesh-fencing-security-gates"],
     title: "Steel Fabrication & Welding in Vredenburg, West Coast",
     h1: "Steel fabrication and welding in Vredenburg",
-    desc: "Owner-run steel fabrication and welding workshop in Vredenburg: custom gates, frames, railings and steelwork made to measure for homes, builders and businesses across the West Coast.",
+    desc: "Steel fabrication and welding workshop in Vredenburg with 10 years of experience: custom gates, frames, railings and steelwork made to measure for homes, builders and businesses across the West Coast.",
     card: "Custom steelwork made to measure in our workshop, for homeowners, builders and businesses.",
-    intro: "Behind every gate and balustrade is a working steel fabrication workshop on Proses Street, Vredenburg. If you need something made from steel to fit your space, send a photo, sketch or drawing and Vincent will tell you whether it’s something we can build.",
+    intro: "Behind every gate and balustrade is a working steel fabrication workshop on Proses Street, Vredenburg. If you need something made from steel to fit your space, send a photo, sketch or drawing and we’ll tell you whether it’s something we can build.",
     offer: [
       ["Made-to-measure steelwork", "Frames, gates, panels and railings built to your measurements or drawings."],
       ["Work for builders and architects", "Balustrades, stair frames, gates and fencing priced from plans for new builds and renovations."],
@@ -285,10 +284,10 @@ export const services = [
 ];
 
 export const why = [
-  ["You deal with Vincent", "No call centre, no salesman. The owner quotes, builds and fits your job himself."],
-  ["Built in our own workshop", "Every gate and panel is cut and welded at 31 Proses Street, Vredenburg, to your measurements."],
-  ["Measured properly", "A site visit before the price, so the gate fits your opening, slope and wall the first time."],
-  ["Local for the long run", "We’re down the road, not a long drive away. Easy to reach if something needs looking at later."],
+  ["10 years’ experience", "A decade of gates, fencing, balustrades and railings for homes, builders and businesses across the West Coast."],
+  ["Made in our own workshop", "Every gate and panel is cut and welded at 31 Proses Street, Vredenburg, to your measurements."],
+  ["Measured properly", "A site visit before the price, so it fits your opening, slope and wall the first time."],
+  ["Local and easy to reach", "Based in Vredenburg, so we’re close by if anything needs attention later."],
 ];
 
 export const finishes = [
@@ -299,18 +298,18 @@ export const finishes = [
 
 export const steps = [
   ["Send a message", "WhatsApp or call with a photo of the spot and rough measurements."],
-  ["Site visit and price", "Vincent comes out, measures properly, talks finish and options, then gives you the price."],
+  ["Site visit and price", "We come out, measure properly, talk through finishes and options, then give you the price."],
   ["Built in Vredenburg", "Your gate or fence is cut, welded and finished in our workshop."],
   ["Fitted and tested", "Installed, checked and, with a motor, set up with your remotes and shown to you."],
 ];
 
 export const faqs = [
-  ["What should I send to get a price?", "A couple of photos of the opening or fence line, rough measurements (width of the driveway, length of fence), and which town you’re in. That’s enough for Vincent to give you an idea and book a visit to measure properly."],
-  ["Palisade or ClearVu: which one?", "Palisade is the strong, classic spear-top fence that’s easy to see through. ClearVu is a tight mesh that’s much harder to climb or cut, with a cleaner modern look. ClearVu usually costs more. Vincent can show you both and price each for your site."],
+  ["What should I send to get a price?", "A couple of photos of the opening or fence line, rough measurements (width of the driveway, length of fence), and which town you’re in. That’s enough for us to give you an idea and book a visit to measure properly."],
+  ["Palisade or ClearVu: which one?", "Palisade is the strong, classic spear-top fence that’s easy to see through. ClearVu is a tight mesh that’s much harder to climb or cut, with a cleaner modern look. ClearVu usually costs more. We can show you both and price each for your site."],
   ["Sliding gate or swing gate?", "A sliding gate needs space along the inside of the wall but no room to swing, and it isn’t pushed around by the wind. A swing gate needs clear space to open into, and suits shorter walls or pedestrian entrances. A slope in the driveway can decide it, which is one reason we measure on site."],
-  ["Can you put a motor on my existing gate?", "Often, yes, as long as the gate runs freely and is in good condition. Send a photo or video of it opening and closing and Vincent will tell you whether it can be motorised as it is or needs some work first."],
+  ["Can you put a motor on my existing gate?", "Often, yes, as long as the gate runs freely and is in good condition. Send a photo or video of it opening and closing and we’ll tell you whether it can be motorised as it is or needs some work first."],
   ["Will my gate motor work when the power is off?", "Gate motors normally run off a battery that the mains keeps charged, so they keep opening and closing through a power cut until the battery runs low. Ask about battery size if you get long outages."],
   ["Why does the finish matter so much here?", "Salt in the air on the West Coast rusts unprotected steel quickly. Galvanising protects the steel itself, so a galvanised gate lasts much longer near the sea than one that’s only painted."],
   ["Do you do work inside the house too?", "Yes. Staircases, balustrades, loft and landing railings are a big part of what we build, in plain steel or with timber handrails and treads. Send a photo of the space and the height of the drop."],
-  ["How long does a job take?", "It depends on the size of the job and the finish (galvanising adds time because the steel goes away to be dipped). Vincent will give you a timeline along with the price."],
+  ["How long does a job take?", "It depends on the size of the job and the finish (galvanising adds time because the steel goes away to be dipped). We’ll give you a timeline along with the price."],
 ];

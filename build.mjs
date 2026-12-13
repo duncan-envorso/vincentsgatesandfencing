@@ -28,7 +28,7 @@ const business = {
   '@id': bizId,
   name: site.name,
   alternateName: ['Vincents Gates and Fencing', 'Vincent’s Gates & Fencing Vredenburg'],
-  description: 'Owner-run steel fabrication workshop in Vredenburg making and installing sliding gates, palisade, ClearVu, mesh and slatted fencing, balustrades, staircases, railings, burglar bars and gate motors across Saldanha Bay and the West Coast of South Africa.',
+  description: 'Steel fabrication workshop in Vredenburg with 10 years of experience making and installing sliding gates, palisade, ClearVu, mesh and slatted fencing, balustrades, staircases, railings, burglar bars and gate motors across Saldanha Bay and the West Coast of South Africa.',
   url: U + '/',
   telephone: site.phoneIntl,
   ...(site.email ? { email: site.email } : {}),
@@ -126,10 +126,10 @@ const footer = () => `
 
 <div class="mbar" id="mbar">
   <a class="btn" href="/#quote">Get a quote</a>
-  <a class="btn wa" href="${wa('Hi Vincent, I’d like a quote for ')}" target="_blank" rel="noopener">WhatsApp</a>
+  <a class="btn wa" href="${wa('Hi, I’d like a quote for ')}" target="_blank" rel="noopener">WhatsApp</a>
   <a class="btn ghost" href="${tel}">Call</a>
 </div>
-<a class="wa-float" href="${wa('Hi Vincent, I’d like a quote for ')}" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+<a class="wa-float" href="${wa('Hi, I’d like a quote for ')}" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
   <svg viewBox="0 0 32 32" width="28" height="28" aria-hidden="true"><path fill="currentColor" d="M16 3C9 3 3.3 8.6 3.3 15.6c0 2.4.7 4.6 1.9 6.6L3 29l7-2.1c1.9 1 4 1.6 6 1.6 7 0 12.7-5.7 12.7-12.7S23 3 16 3zm0 23.2c-1.9 0-3.8-.5-5.4-1.5l-.4-.2-4.1 1.2 1.2-4-.3-.4c-1.1-1.7-1.7-3.7-1.7-5.7C5.3 9.7 10.1 5 16 5s10.7 4.7 10.7 10.6S21.9 26.2 16 26.2zm5.9-7.9c-.3-.2-1.9-1-2.2-1.1-.3-.1-.5-.2-.7.2-.2.3-.8 1-1 1.2-.2.2-.4.2-.7.1-.3-.2-1.4-.5-2.6-1.6-1-.9-1.6-1.9-1.8-2.2-.2-.3 0-.5.1-.7l.5-.6c.2-.2.2-.4.3-.6.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.2-1.2 2.8s1.2 3.3 1.4 3.5c.2.2 2.4 3.7 5.8 5.1.8.4 1.4.6 1.9.7.8.3 1.6.2 2.2.1.7-.1 1.9-.8 2.2-1.5.3-.8.3-1.4.2-1.5-.1-.2-.3-.3-.6-.4z"/></svg>
 </a>
 <dialog class="lb" id="lb" aria-label="Photo viewer">
@@ -150,15 +150,15 @@ const quoteSection = () => `
   <div class="wrap qgrid">
     <div>
       <h2>Get a quote</h2>
-      <p class="intro">Tell us roughly what you need. Your message goes straight to Vincent, who’ll come and measure, then give you a price.</p>
+      <p class="intro">Tell us roughly what you need. We’ll reply to book a site visit, measure properly, then give you a price.</p>
       <ol class="next">
         <li>Fill in the form, it takes a minute</li>
         <li>Send it on WhatsApp${site.email ? ' or email' : ''}</li>
-        <li>Vincent replies to book a site visit</li>
+        <li>We reply to book a site visit</li>
       </ol>
       <ul class="contact">
         <li><span>Phone</span><a href="${tel}">${esc(site.phone)}</a></li>
-        <li><span>WhatsApp</span><a href="${wa('Hi Vincent, I’d like a quote for ')}" target="_blank" rel="noopener">Message us</a></li>
+        <li><span>WhatsApp</span><a href="${wa('Hi, I’d like a quote for ')}" target="_blank" rel="noopener">Message us</a></li>
         ${site.email ? `<li><span>Email</span><a href="mailto:${esc(site.email)}">${esc(site.email)}</a></li>` : ''}
         <li><span>Workshop</span><b>${esc(fullAddress)}</b></li>
         ${site.hours.length ? `<li><span>Hours</span><b>${site.hours.map(esc).join('\n')}</b></li>` : ''}
@@ -172,7 +172,7 @@ const quoteSection = () => `
         </label>
       </div>
       <div class="row2">
-        <label>Your phone number <small>(so Vincent can call back)</small><input id="f-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" placeholder="e.g. 072 123 4567"></label>
+        <label>Your phone number <small>(so we can call you back)</small><input id="f-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" placeholder="e.g. 072 123 4567"></label>
         <label>Best time to reach you
           <select id="f-when" name="when"><option>Any time</option><option>Mornings</option><option>Afternoons</option><option>After 5 pm</option><option>Weekends</option></select>
         </label>
@@ -206,7 +206,7 @@ const faqBlock = (list, id = 'faq', title = 'Questions people ask') => `
 
 const svcCard = s => {
   const pic = s.img ? `<img src="/assets/work/${s.img}-sm.jpg" alt="${esc(photo(s.img)?.t || s.short)}" loading="lazy" width="720" height="540">` : '';
-  return `<article class="card"><a class="cimg" href="${svcUrl(s)}" tabindex="-1" aria-hidden="true">${pic}</a><div><h3><a href="${svcUrl(s)}">${esc(s.short)}</a></h3><p>${esc(s.card)}</p><div class="acts"><a href="${svcUrl(s)}">More about ${esc(s.short.toLowerCase())}</a><a href="/?need=${encodeURIComponent(s.short)}#quote">Quote for this</a></div></div></article>`;
+  return `<article class="card"><a class="cimg" href="${svcUrl(s)}" tabindex="-1" aria-hidden="true">${pic}</a><div><h3><a href="${svcUrl(s)}">${esc(s.short)}</a></h3><p>${esc(s.card)}</p><div class="acts"><a href="${svcUrl(s)}" aria-label="Learn more about ${esc(s.short)}">Learn more</a><a href="/?need=${encodeURIComponent(s.short)}#quote">Quote for this</a></div></div></article>`;
 };
 
 /* ── home page ───────────────────────────────────────── */
@@ -216,7 +216,7 @@ const cats = ['All', ...new Set(work.map(w => w.c))];
 
 const home = () => head({
   title: 'Steel Gates, Fencing & Balustrades in Vredenburg | Vincent’s',
-  desc: 'Owner-run steel workshop in Vredenburg. Sliding gates, palisade, ClearVu and slatted fencing, balustrades, staircases, railings, burglar bars and gate motors across Saldanha, Langebaan and the West Coast. Call 079 363 3994.',
+  desc: 'Sliding gates, palisade, ClearVu and slatted fencing, balustrades, staircases, railings, burglar bars and gate motors. 10 years’ experience. Made in Vredenburg, installed across Saldanha Bay and the West Coast. Call 079 363 3994.',
   path: '/',
   graph: [business, { '@type': 'WebSite', '@id': `${U}/#website`, url: U + '/', name: site.name, publisher: { '@id': bizId }, inLanguage: 'en-ZA' }, faqLd(faqs)],
 }) + header() + `
@@ -224,14 +224,14 @@ const home = () => head({
 <section class="hero" id="top">
   <div class="hgrid">
     <div class="htext">
-      <p class="place">Vredenburg workshop · serving all of Saldanha Bay</p>
+      <p class="place">10 years’ experience · Vredenburg workshop · serving all of Saldanha Bay</p>
       <h1>Steel gates, fencing and balustrades, welded in Vredenburg.</h1>
-      <p class="lead">Made to measure for homes and businesses on the West Coast. You deal with Vincent himself, from the first measurement to the last bolt.</p>
+      <p class="lead">Sliding gates, palisade and mesh fencing, staircases, railings and custom steelwork, made to measure for homes and businesses across the West Coast. Backed by 10 years of experience.</p>
       <div class="cta">
         <a class="btn" href="#quote">Get a quote</a>
         <a class="btn ghost" href="#work">See our work</a>
       </div>
-      <p class="reach">Or <a href="${wa('Hi Vincent, I’d like a quote for ')}" target="_blank" rel="noopener">WhatsApp Vincent</a> · call <a href="${tel}">${esc(site.phone)}</a></p>
+      <p class="reach">Or <a href="${wa('Hi, I’d like a quote for ')}" target="_blank" rel="noopener">WhatsApp us</a> · call <a href="${tel}">${esc(site.phone)}</a></p>
     </div>
     <figure class="hphoto">
       <img src="/assets/work/charcoal-slatted-gate.jpg" srcset="/assets/work/charcoal-slatted-gate-sm.jpg 720w, /assets/work/charcoal-slatted-gate.jpg 1600w" sizes="(max-width:900px) 100vw, 55vw" alt="Charcoal slatted sliding gate with a matching pedestrian gate, made and installed by Vincent’s Gates &amp; Fencing" width="1600" height="1200" fetchpriority="high">
@@ -242,10 +242,10 @@ const home = () => head({
 
 <section class="proof" aria-label="Why choose Vincent’s">
   <ul class="wrap">
-    <li><b>Owner-built</b><span>Quoted, welded and fitted by Vincent</span></li>
+    <li><b>10 years’ experience</b><span>Gates, fencing and steelwork</span></li>
     <li><b>Made to measure</b><span>Every job measured on site first</span></li>
     <li><b>Coastal finishes</b><span>Protection chosen for salty air</span></li>
-    <li><b>Local</b><span>Workshop in ${esc(site.town)}</span></li>
+    <li><b>Own workshop</b><span>Fabricated in ${esc(site.town)}</span></li>
   </ul>
 </section>
 
@@ -254,7 +254,7 @@ const home = () => head({
     <div class="whead">
       <div>
         <h2>Our work</h2>
-        <p class="intro">Every piece here was measured, built in the Vredenburg workshop and fitted by Vincent. Tap a photo to see it bigger.</p>
+        <p class="intro">Every piece here was measured on site, fabricated in our Vredenburg workshop and installed by us. Tap a photo to see it bigger.</p>
       </div>
       <div class="filters" id="filters" role="group" aria-label="Filter photos">${cats.map(c => `<button type="button" aria-pressed="${c === 'All'}" data-c="${esc(c)}">${esc(c)}</button>`).join('')}</div>
     </div>
@@ -278,8 +278,8 @@ const home = () => head({
       <img src="/assets/work/staircase-balustrade-sm.jpg" srcset="/assets/work/staircase-balustrade-sm.jpg 720w, /assets/work/staircase-balustrade.jpg 1280w" sizes="(max-width:900px) 100vw, 45vw" alt="Black steel staircase balustrade with rectangular feature bars" loading="lazy">
     </figure>
     <div>
-      <h2>One owner, start to finish</h2>
-      <p class="intro">Vincent’s is a small, owner-run steel fabrication workshop, not a sales office. Vincent quotes, builds and installs every job himself, so nothing gets lost between a salesman and the workshop.</p>
+      <h2>10 years of gates, fencing and balustrades</h2>
+      <p class="intro">For 10 years we’ve been fabricating and installing steelwork for homes, builders and businesses on the West Coast. That experience shows in the details: gates that run smoothly, fences that line up, and balustrades that fit the first time.</p>
       <ul class="why">${why.map(([b, t]) => `<li><b>${esc(b)}</b><span>${esc(t)}</span></li>`).join('')}</ul>
     </div>
   </div>
@@ -321,7 +321,7 @@ const servicePage = s => {
   const pics = s.photos.map(photo).filter(Boolean);
   const hero = s.img ? photo(s.img) : null;
   const related = services.filter(x => x !== s).slice(0, 9);
-  const waMsg = `Hi Vincent, I’d like a quote for ${s.short.toLowerCase()}.`;
+  const waMsg = `Hi, I’d like a quote for ${s.short.toLowerCase()}.`;
   const graph = [
     { '@type': 'Service', '@id': `${U}${svcUrl(s)}#service`, name: s.short, serviceType: s.short, description: s.desc, url: U + svcUrl(s), provider: { '@id': bizId }, areaServed: towns.map(t => ({ '@type': 'City', name: t.name })), ...(hero ? { image: `${U}/assets/work/${hero.f}.jpg` } : {}) },
     { ...business },
@@ -365,7 +365,7 @@ ${pics.length ? `
   <div class="wrap pricegrid">
     <div>
       <h2>What affects the price</h2>
-      <p class="intro">Every job is priced after Vincent has seen the site, because these all change the cost. A photo and rough sizes on WhatsApp get you a ballpark first.</p>
+      <p class="intro">Every job is priced after we’ve seen the site, because these all change the cost. A photo and rough sizes on WhatsApp get you a ballpark first.</p>
     </div>
     <ul class="plist">${s.price.map(p => `<li>${esc(p)}</li>`).join('')}</ul>
   </div>
@@ -381,8 +381,8 @@ ${pics.length ? `
 ${faqBlock(s.faq, 'faq', `${s.short}: common questions`)}
 <section class="band orange">
   <div class="wrap ctaband">
-    <div><h2>Get a price for ${esc(s.short.toLowerCase())}</h2><p>Send a photo and rough measurements. Vincent will reply, then come out to measure.</p></div>
-    <div class="cta"><a class="btn dk" href="${wa(waMsg)}" target="_blank" rel="noopener">WhatsApp Vincent</a><a class="btn ghost dk" href="${tel}">Call ${esc(site.phone)}</a></div>
+    <div><h2>Get a price for ${esc(s.short.toLowerCase())}</h2><p>Send a photo and rough measurements. We’ll reply, then come out to measure.</p></div>
+    <div class="cta"><a class="btn dk" href="${wa(waMsg)}" target="_blank" rel="noopener">WhatsApp us</a><a class="btn ghost dk" href="${tel}">Call ${esc(site.phone)}</a></div>
   </div>
 </section>
 
@@ -408,8 +408,8 @@ const areasPage = () => head({
   <div class="wrap">
     <p class="place">Workshop: ${esc(fullAddress)}</p>
     <h1>Steel gates, fencing and balustrades across the West Coast</h1>
-    <p class="lead">Everything is made in our workshop in Vredenburg and installed by Vincent across the Saldanha Bay area and along the West Coast. These are the towns we work in most. If yours isn’t listed, ask anyway.</p>
-    <div class="cta"><a class="btn" href="${wa('Hi Vincent, I’d like a quote. I’m in ')}" target="_blank" rel="noopener">WhatsApp for a quote</a><a class="btn ghost" href="${tel}">Call ${esc(site.phone)}</a></div>
+    <p class="lead">Everything is made in our workshop in Vredenburg and installed by us across the Saldanha Bay area and along the West Coast. These are the towns we work in most. If yours isn’t listed, ask anyway.</p>
+    <div class="cta"><a class="btn" href="${wa('Hi, I’d like a quote. I’m in ')}" target="_blank" rel="noopener">WhatsApp for a quote</a><a class="btn ghost" href="${tel}">Call ${esc(site.phone)}</a></div>
   </div>
 </section>
 <section class="band light">
@@ -472,13 +472,13 @@ Sitemap: ${U}/sitemap.xml
 
 const llms = `# ${site.name}
 
-> Owner-run steel fabrication and welding workshop at ${fullAddress}, ${site.region}, South Africa. Makes and installs sliding and swing gates, palisade, ClearVu/mesh and slatted fencing, steel balustrades and staircases, pool/balcony/deck railings, burglar bars and gate motors for homes, builders and businesses across Saldanha Bay and the West Coast. The owner, ${site.owner}, measures, builds and installs every job.
+> Steel fabrication and welding workshop with 10 years of experience, at ${fullAddress}, ${site.region}, South Africa. Makes and installs sliding and swing gates, palisade, ClearVu/mesh and slatted fencing, steel balustrades and staircases, pool/balcony/deck railings, burglar bars and gate motors for homes, builders and businesses across Saldanha Bay and the West Coast. Every job is measured on site, fabricated in the Vredenburg workshop and installed by the same team.
 
 ## Contact
 - Phone: ${site.phone} (international ${site.phoneIntl})
 - WhatsApp: https://wa.me/${site.whatsapp}
 ${site.email ? `- Email: ${site.email}\n` : ''}- Workshop: ${fullAddress}, ${site.region}, South Africa
-${site.hours.length ? `- Hours: ${site.hours.join('; ')}\n` : ''}- How to get a quote: send a photo of the spot, rough measurements and the town on WhatsApp; ${site.owner} then visits to measure and gives a price. Prices are not published because every job is made to measure.
+${site.hours.length ? `- Hours: ${site.hours.join('; ')}\n` : ''}- How to get a quote: send a photo of the spot, rough measurements and the town on WhatsApp; the team then visits to measure and gives a price. Prices are not published because every job is made to measure.
 
 ## Areas served
 ${towns.map(t => `- ${t.name}`).join('\n')}
